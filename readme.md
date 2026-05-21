@@ -1,4 +1,4 @@
-# Request for Comments (RFC): Migrating Uno Wallet to Native Secure Element Architecture
+# Migrating Uno Wallet to Native Secure Element Architecture
 
 ---
 
